@@ -1,0 +1,11 @@
+// components/AnalyticsCard.jsx
+export default function AnalyticsCard({ title, children }) {
+  return (
+    <div className="bg-white rounded-2xl shadow-sm p-5">
+      <h3 className="text-sm font-semibold text-green-600 mb-4">
+        {title}
+      </h3>
+      {children}
+    </div>
+  );
+}
