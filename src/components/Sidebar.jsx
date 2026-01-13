@@ -1,4 +1,3 @@
-import React from "react";
 import { NavLink } from "react-router-dom";
 import { MdDashboard } from "react-icons/md";
 import { FaBuildingUser, FaRectangleList, FaFileCode } from "react-icons/fa6";

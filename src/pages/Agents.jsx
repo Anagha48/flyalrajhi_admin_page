@@ -37,7 +37,7 @@ function Agents() {
               status: <StatusPill status="ACTIVE"/>,
               bookings: "89",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),
@@ -48,7 +48,7 @@ function Agents() {
               status: <StatusPill status="PENDING"/>,
               bookings: "34",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),
@@ -59,7 +59,7 @@ function Agents() {
               status: <StatusPill status="ACTIVE"/>,
               bookings: "212",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),
@@ -70,7 +70,7 @@ function Agents() {
               status:<StatusPill status="SUSPENDED"/>,
               bookings: "67",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),
@@ -80,7 +80,7 @@ function Agents() {
               status: <StatusPill status="ACTIVE"/>,
               bookings: "145",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),
@@ -91,7 +91,7 @@ function Agents() {
               status: <StatusPill status="ACTIVE"/>,
               bookings: "98",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   Edit
                 </button>
               ),

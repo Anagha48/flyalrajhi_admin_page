@@ -25,7 +25,7 @@ function Bookings() {
               amount: "SAR 845",
               date: "2026-01-05",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   View
                 </button>
               ),
@@ -37,7 +37,7 @@ function Bookings() {
               amount: "SAR 640",
               date: "2026-01-05",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   View
                 </button>
               ),
@@ -49,7 +49,7 @@ function Bookings() {
               amount: "SAR 1,120",
               date: "2026-01-06",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   View
                 </button>
               ),
@@ -61,7 +61,7 @@ function Bookings() {
               amount: "SAR 0",
               date: "2026-01-06",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   View
                 </button>
               ),
@@ -73,7 +73,7 @@ function Bookings() {
               amount: "SAR 950",
               date: "2026-01-05",
               actions: (
-                <button className="px-3 py-1 border border-gray-300 rounded text-sm hover:bg-gray-100">
+                <button className="px-3 py-1 border border-gray-300 rounded text-sm">
                   View
                 </button>
               ),
