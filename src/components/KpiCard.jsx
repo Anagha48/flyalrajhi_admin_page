@@ -34,13 +34,13 @@ const kpiData = [
 function KpiCard() {
   return (
     <div className="section mb-10">
-      <h2 className="text-lg mb-4 pb-2 mt-4 border-b border-gray-300 font-bold">
+      <h2 className="text-lg mb-4 pb-2 mt-4 border-b border-gray-300 font-bold dark:text-gray-400 dark:border-slate-700">
         Key Performance Indicators
       </h2>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 gap-4">
         {kpiData.map((item, index) => (
-          <div key={index} className="bg-white rounded-xl shadow-md p-4 sm:p-5 transform transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-lg">
+          <div key={index} className="bg-white rounded-xl shadow-md p-4 sm:p-5 transform transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-lg dark:bg-slate-900">
             <h3 className="text-sm sm:text-base text-[var(--brand-green)] font-semibold">
               {item.title}
             </h3>

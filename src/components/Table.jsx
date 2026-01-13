@@ -17,7 +17,7 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
   const currentData = filteredData.slice(startIndex, startIndex + rowsPerPage);
 
   return (
-    <div className="bg-white rounded-xl shadow-md p-5">
+    <div className="bg-white rounded-xl shadow-md p-5 dark:bg-slate-900 dark:text-gray-300">
       {title && (
         <h2 className="text-md font-bold text-[var(--brand-green)] mb-4">
           {title}
@@ -27,7 +27,7 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
       {showSearch && (
         <input
           type="search"
-          className="w-full sm:w-72 md:w-96 lg:w-[28rem] border border-gray-300 rounded-md p-2 mb-4 text-gray-800 bg-white text-sm placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gray-400"
+          className="w-full  border border-gray-300 rounded-md p-2 mb-4 text-gray-800 bg-white text-sm placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-gray-400"
           placeholder={searchPlaceholder}
           value={searchTerm}
           onChange={(e) => {
@@ -40,7 +40,7 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
       {/* Table */}
       <table className="w-full text-sm">
         <thead>
-          <tr className="border-b border-gray-300">
+          <tr className="border-b border-gray-200 bg-white dark:bg-slate-950 dark:border-slate-700">
             {columns.map((col) => (
               <th key={col} className="text-left p-3">
                 {col}
@@ -51,7 +51,8 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
 
         <tbody>
           {currentData.map((row, i) => (
-            <tr key={i} className="border-b border-gray-200">
+            <tr key={i} className="border-b border-gray-200 dark:border-slate-700 dark:hover:bg-slate-800
+    transition-colors" >
               {Object.values(row).map((cell, j) => (
                 <td key={j} className="p-4 text-sm">
                   {cell}
@@ -88,7 +89,7 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
               className={`px-3 py-1 border border-gray-300 rounded text-sm ${
                 currentPage === page
                   ? "bg-green-500 text-white border-green-500"
-                  : "hover:bg-gray-100"
+                  : "hover:bg-gray-100 dark:text-white hover:dark:text-gray-900" 
               }`}
             >
               {page}
@@ -96,11 +97,9 @@ function Table({ title, columns, data, rowsPerPage = 3, showSearch = false, sear
           );
         })}
 
-        <button
-          onClick={() => setCurrentPage((p) => Math.min(p + 1, totalPages))}
+        <button onClick={() => setCurrentPage((p) => Math.min(p + 1, totalPages))}
           disabled={currentPage === totalPages}
-          className="px-3 py-1 border border-gray-300 rounded text-sm disabled:opacity-50"
-        >
+          className="px-3 py-1 border border-gray-300 rounded text-sm disabled:opacity-50">
           Next
         </button>
       </div>

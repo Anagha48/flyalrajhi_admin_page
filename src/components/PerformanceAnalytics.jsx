@@ -6,8 +6,8 @@ import ApiUsageChart from "./ApiUsageChart";
 
 export default function PerformanceAnalytics() {
   return (
-    <div className="bg-slate-50 p-0 rounded-xl">
-      <h2 className="text-lg font-semibold mb-6 border-b border-gray-300 pb-3">
+    <div className=" dark:text-gray-400 ">
+      <h2 className="text-lg font-semibold mb-6 border-b border-gray-300 pb-3 dark:border-slate-700">
         Performance & Usage Analytics
       </h2>
 

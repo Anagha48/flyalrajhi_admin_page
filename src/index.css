@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
    --brand-green: #22c55e;
@@ -9,8 +11,8 @@
 body {
   font-family: inherit;
 }
-th {
+/* th {
     background: #f1f5f9;
     font-weight: 600;
     color: var(--primary);
-}
+} */

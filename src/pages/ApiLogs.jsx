@@ -1,14 +1,14 @@
 import Header from "../components/Header";
 import Table from "../components/Table";
-import Footer from "../components/footer";
+import Footer from "../components/Footer";
 
 function ApiLogs() {
   return (
-    <div className="flex-1 bg-slate-50 min-h-screen">
+    <div className="flex-1 bg-slate-50 min-h-screen dark:bg-slate-950">
       <Header />
 
       <div className="p-6">
-        <h2 className="text-lg font-bold mb-4 pb-2 border-b border-gray-300">
+        <h2 className="text-lg font-bold mb-4 pb-2 border-b border-gray-300 dark:text-gray-400 dark:border-slate-700">
           API Logs
         </h2>
 
@@ -95,7 +95,7 @@ function ApiLogs() {
               agent: "Peak",
             },
           ]}
-          rowsPerPage={5}
+          rowsPerPage={7}
         />
       </div>
       <Footer />
