@@ -45,7 +45,7 @@ function KpiCard() {
               {item.title}
             </h3>
 
-            <p className="text-xs sm:text-sm font-bold my-2 text-[var(--muted)]">
+            <p className="text-xs sm:text-sm font-bold my-2 text-[var(--muted)] dark:text-gray-400">
               {item.value}
             </p>
 
